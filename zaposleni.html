@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <title>FPU sajt, zaposleni</title>
+
+    <link rel="stylesheet" href="style.css">
+
+
+    
+</head>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+  const slider = document.querySelector('.profesori-slider');
+  const left = document.querySelector('.slider-btn.left');
+  const right = document.querySelector('.slider-btn.right');
+
+  right.addEventListener('click', () => {
+    slider.scrollBy({ left: 300, behavior: 'smooth' });
+  });
+
+  left.addEventListener('click', () => {
+    slider.scrollBy({ left: -300, behavior: 'smooth' });
+  });
+
+});
+</script>
+
+
+
+<body>
+
+
+    
+   <header>
+
+    <!-- LEVO: LOGO -->
+    <div class="logo">
+        <img src="FPU LOGO.png" alt="Logo">
+    </div>
+
+    <!-- SREDINA: NAVIGACIJA -->
+    <nav class="navigacija">
+        <ul>
+            <li><a href="o-fakultetu.html">O FAKULTETU</a></li>
+            <li><a href="#">STUDIJE</a></li>
+            <li><a href="#">STUDENTI</a></li>
+            <li><a href="#">UPIS</a></li>
+            <li><a href="#">GALERIJA</a></li>
+            <li><a href="#">VESTI</a></li>
+            <li><a href="#">KONTAKT</a></li>
+        </ul>
+    </nav>
+
+    <!-- DESNO: JEZIK + PRETRAGA -->
+    <div class="actions">
+        <button>Ćir / Lat</button>
+        <img src="SEARCH.png" alt="Pretraga">
+    </div>
+
+</header>
+
+
+<main>
+
+<section class="glavni naslov">
+
+    <h1>ZAPOSLENI</h1>
+
+</section>
+
+
+
+<section>
+    <!-- Prvi podnaslov -->
+    <h2>Nastavno osoblje</h2>
+</section>
+
+<div class="divider divider--thin"></div>
+
+<section class="zaposleni emeritusi">
+    <h2>Profesori emeritusi</h2>
+
+    <!-- WRAPPER -->
+    <div class="profesori-slider">
+
+        <a href="profesor1.html" class="profesor-card">
+            <img src="profesor1.jpg">
+            <h3>MILANKA BERBEROVIĆ</h3>
+            <p>Uža umetnička oblast Scenski kostim Predmet koji je nastavnik držao Scenski kostim Predmet koji nastavnik... vidi još </p>
+        </a>
+
+        <a href="#" class="profesor-card">
+            <img src="profesor2.jpg">
+            <h3>JASNA DRAGOVIĆ</h3>
+            <p>Uža umetnička oblast Scenografija Predmet koji je nastavnik držao TV i filmska scenografija Školovanje Diplomirala 1977.... vidi još </p>
+        </a>
+
+        <a href="#" class="profesor-card">
+            <img src="profesor3.jpg">
+            <h3>BRANIMIR KARANOVIĆ</h3>
+            <p>Uža umetnička oblast Fotografija Predmet koji je nastavnik držao Kreativna fotografija Školovanje Magistrirao... vidi još </p>
+        </a>
+
+        <a href="#" class="profesor-card">
+            <img src="profesor4.jpg">
+            <h3>OLIVERA STOJADINOVIĆ</h3>
+            <p>Redovni profesor Uža umetnička oblast: Pismo Predmet: Pismo Radi na Fakultetu primenjenih umetnosti od 1995. godine... vidi još</p>
+        </a>
+
+        <a href="profesor1.html" class="profesor-card">
+            <img src="profesor1.jpg">
+            <h3>MILANKA BERBEROVIĆ</h3>
+            <p>Uža umetnička oblast Scenski kostim Predmet koji je nastavnik držao Scenski kostim Predmet koji nastavnik... vidi još </p>
+        </a>
+
+        <a href="#" class="profesor-card">
+            <img src="profesor2.jpg">
+            <h3>JASNA DRAGOVIĆ</h3>
+            <p>Uža umetnička oblast Scenografija Predmet koji je nastavnik držao TV i filmska scenografija Školovanje Diplomirala 1977.... vidi još </p>
+        </a>
+
+        <a href="#" class="profesor-card">
+            <img src="profesor3.jpg">
+            <h3>BRANIMIR KARANOVIĆ</h3>
+            <p>Uža umetnička oblast Fotografija Predmet koji je nastavnik držao Kreativna fotografija Školovanje Magistrirao... vidi još </p>
+        </a>
+
+        <a href="#" class="profesor-card">
+            <img src="profesor4.jpg">
+            <h3>OLIVERA STOJADINOVIĆ</h3>
+            <p>Redovni profesor Uža umetnička oblast: Pismo Predmet: Pismo Radi na Fakultetu primenjenih umetnosti od 1995. godine... vidi još</p>
+        </a>
+
+    </div>
+
+    <!-- STRELICE -->
+    <div class="slider-controls">
+        <button class="slider-btn left"></button>
+        <button class="slider-btn right"></button>
+    </div>
+</section>
+
+</main>
+
+
+
+
+
+
+
+
+
+<footer class="main-footer">
+
+    <!-- GORNJI DEO: logo + navigacija -->
+    <div class="footer-top">
+
+        <!-- LEVO: logo -->
+        <div class="footer-logo">
+            <img src="FPU LOGO.png" alt="Logo Fakulteta">
+        </div>
+
+        <!-- PRODUŽETAK: navigacija -->
+        <nav class="footer-nav">
+            <ul>
+                <li><a href="o-fakultetu.html">O FAKULTETU</a></li>
+                <li><a href="#">STUDIJE</a></li>
+                <li><a href="#">STUDENTI</a></li>
+                <li><a href="#">GALERIJA</a></li>
+                <li><a href="#">KONTAKT</a></li>
+            </ul>
+        </nav>
+
+    </div>
+
+    <!-- DONJI DEO: adrese + društvene mreže -->
+    <div class="footer-bottom">
+
+        <!-- LEVO: adrese -->
+        <div class="footer-address">
+
+  <div class="address-block">
+    <p>KRALJA PETRA 4</p>
+    <p>Dekanat</p>
+    <p>Sekretarijat i stručne službe</p>
+  </div>
+
+  <div class="address-block">
+    <p>KOSANČIĆEV VENAC 2</p>
+    <p>Rektorat Univerziteta umetnosti</p>
+    <p>Biblioteka</p>
+  </div>
+
+  <div class="address-block">
+    <p>KARAĐORĐEVA 15</p>
+  </div>
+
+  <div class="address-block">
+    <p>SLOBODANKE DANKE SAVIĆ 21</p>
+  </div>
+
+</div>
+
+        <!-- DESNO: društvene mreže -->
+        <ul class="footer-social">
+        <li><a href="#"><img src="FACEBOOK.png" alt="Facebook"> Facebook</a></li>
+        <li><a href="#"><img src="INSTAGRAM.png" alt="Instagram"> Instagram</a></li>
+        <li><a href="#"><img src="LINKDIN.png" alt="LinkedIn"> LinkedIn</a></li>
+        <li><a href="#"><img src="VIMEO.png" alt="Vimeo"> Vimeo</a></li>
+        </ul>
+
+    </div>
+
+</footer>
+
+
+
+</body>
+</html>
